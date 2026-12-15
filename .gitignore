@@ -6,4 +6,4 @@ crash.log
 *.tfvars
 *.tfplan
 tfplan
-.terraform.lock.hcl.bak
+.terraform.lock.*
