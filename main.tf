@@ -92,7 +92,7 @@ resource "azurerm_container_app" "frontend" {
   }
 
   ingress {
-    external_enabled = false
+    external_enabled = true
     target_port      = 80
     traffic_weight {
       latest_revision = true
