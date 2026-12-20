@@ -1,6 +1,6 @@
 variable "registr_name" {
   type    = string
-  default = "acr1521"
+  default = "acr2021"
 }
 variable "rg" {
   type    = string
