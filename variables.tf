@@ -4,7 +4,7 @@ variable "registr_name" {
 }
 variable "rg" {
   type    = string
-  default = "rg27"
+  default = "rg1512"
 }
 variable "location" {
   type    = string
