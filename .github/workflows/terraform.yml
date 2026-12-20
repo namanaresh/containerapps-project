@@ -2,10 +2,10 @@ name: Terraform Azure Deploy
 
 on:
   pull_request:
-    paths: ["*"]
+    paths: ["**.tf"]
   push:
     branches: [main]
-    paths: ["*"]
+    paths: ["**.tf"]
 
 permissions:
   contents: read
@@ -24,7 +24,7 @@ env:
 
 defaults:
   run:
-    working-directory: terraform
+    working-directory: .
 
 jobs:
   plan:
