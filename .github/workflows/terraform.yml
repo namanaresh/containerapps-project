@@ -2,10 +2,10 @@ name: Terraform Azure Deploy
 
 on:
   pull_request:
-    paths: ["terraform/**"]
+    paths: ["*"]
   push:
     branches: [main]
-    paths: ["terraform/**"]
+    paths: ["*"]
 
 permissions:
   contents: read
